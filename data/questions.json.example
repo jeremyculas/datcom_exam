@@ -1,0 +1,13 @@
+[
+  {
+    "question": "Who is the main character in The Fellowship of the Ring?",
+    "expected_sources": ["lord-of-the-rings"],
+    "expected_chunks": []
+  },
+  {
+    "question": "What is the name of Anakin Skywalker's master?",
+    "expected_sources": ["revenge-of-the-sith"],
+    "expected_chunks": []
+  }
+]
+
